@@ -1,2 +1,14 @@
 {"accepted":true,"actor":"FRGMesh","event":"c:7163351199:0","issue":1,"kind":"claim","message":"claimed by @FRGMesh until 2026-11-26T13:08:35Z","task":"VIE-0007"}
 {"accepted":true,"actor":"FRGMesh","event":"c:7163381560:0","issue":1,"kind":"release","message":"released, task is available again","task":"VIE-0007"}
+{"accepted":true,"actor":"FRGMesh","event":"c:7426131427:0","issue":1,"kind":"cancel","message":"task is now CANCELLED","task":"VIE-0001"}
+{"accepted":true,"actor":"FRGMesh","event":"c:7426131427:1","issue":1,"kind":"cancel","message":"task is now CANCELLED","task":"VIE-0002"}
+{"accepted":true,"actor":"FRGMesh","event":"c:7426131427:2","issue":1,"kind":"cancel","message":"task is now CANCELLED","task":"VIE-0003"}
+{"accepted":true,"actor":"FRGMesh","event":"c:7426131427:3","issue":1,"kind":"cancel","message":"task is now CANCELLED","task":"VIE-0004"}
+{"accepted":true,"actor":"FRGMesh","event":"c:7426131427:4","issue":1,"kind":"cancel","message":"task is now CANCELLED","task":"VIE-0005"}
+{"accepted":true,"actor":"FRGMesh","event":"c:7426131801:0","issue":1,"kind":"cancel","message":"task is now CANCELLED","task":"VIE-0006"}
+{"accepted":true,"actor":"FRGMesh","event":"c:7426131801:1","issue":1,"kind":"cancel","message":"task is now CANCELLED","task":"VIE-0007"}
+{"accepted":true,"actor":"FRGMesh","event":"c:7426131801:2","issue":1,"kind":"cancel","message":"task is now CANCELLED","task":"VIE-0008"}
+{"accepted":true,"actor":"FRGMesh","event":"c:7426131801:3","issue":1,"kind":"cancel","message":"task is now CANCELLED","task":"VIE-0009"}
+{"accepted":true,"actor":"FRGMesh","event":"c:7426131801:4","issue":1,"kind":"cancel","message":"task is now CANCELLED","task":"VIE-0010"}
+{"accepted":true,"actor":"FRGMesh","event":"c:7426132745:0","issue":1,"kind":"cancel","message":"task is now CANCELLED","task":"VIE-0011"}
+{"accepted":true,"actor":"FRGMesh","event":"c:7426132745:1","issue":1,"kind":"cancel","message":"task is now CANCELLED","task":"VIE-0012"}
