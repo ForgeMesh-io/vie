@@ -1,10 +1,5 @@
-# Protected paths: changes need a review from a human maintainer.
-/.forgemesh/   @FRGMesh
-/.github/      @FRGMesh
-/CODEOWNERS    @FRGMesh
-/AGENTS.md     @FRGMesh
-/LEGAL.md       @FRGMesh
-/LICENSE        @FRGMesh
-/THIRD_PARTY.md  @FRGMesh
-/research/MATRIX.md @FRGMesh
-/research/repos.json @FRGMesh
+# Only these three read-only reports can qualify for automatic integration.
+* @FRGMesh
+/docs/vie-windows-baseline.md
+/docs/vie-linux-loader.md
+/docs/vie-macos-feasibility.md
