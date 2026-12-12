@@ -28,7 +28,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: ForgeMesh-io/nexus
-          ref: 0ebb75cc9f922a1dcd72de0fec7e61e743a9f88c
+          ref: a45b8b7989e281b22a326bb29eab7c33812c6004
           persist-credentials: false
           sparse-checkout: scripts/integrate.py
           sparse-checkout-cone-mode: false
